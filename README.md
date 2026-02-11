@@ -1,4 +1,4 @@
-# blinkit_proj
+# Bottom Navigation in Flutter
 
 A new Flutter project.
 
